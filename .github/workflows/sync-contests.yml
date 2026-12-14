@@ -1,0 +1,40 @@
+name: Sync AI Contests Daily
+
+on:
+  schedule:
+    # 每天北京时间 08:00 和 20:00 自动抓取最新赛事与官方海报并更新站点
+    - cron: '0 0,12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Pillow for poster compression
+        run: pip install --quiet pillow
+
+      - name: Run contest scraper & site builder
+        run: python scripts/sync_contests.py
+
+      - name: Commit & push updates if changed
+        run: |
+          git config user.name "AI Contest Radar Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add contests.json llms.txt index.html posters/
+          if git diff --cached --quiet; then
+            echo "No new contests or status changes."
+          else
+            git commit -m "chore(sync): auto-update AI contests & posters ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi

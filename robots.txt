@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# AI Agent Manifest & Structured Feed
+# See /llms.txt and /contests.json

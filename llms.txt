@@ -1,0 +1,36 @@
+﻿# AI赛事·实时更新 (CN AI Competition Radar)
+
+> 中国大陆 AI / AIGC 赛事实时聚合画廊与 SABCD 多维能力评估协议。
+> 基准日期: 2026-12-14 | 收录总数: 38
+
+## Agent 接入指引
+- 网页内嵌 JSON 节点: `<script id="agent-contest-feed" type="application/json">`
+- 静态结构化文件: `./contests.json`
+- 浏览器 JS API: `window.AIContestAgentAPI.list()`, `.get(id)`, `.evaluateFit({ skills, days, teamSize }, id)`
+- 本地 CLI: `.\cli.ps1 list -OpenOnly` / `.\cli.ps1 eval -Id <id> -Skills "视频,分镜,剪辑" -Days 10 -TeamSize 1`
+- 配套 Agent Skill: `./skill/SKILL.md`
+
+## 当前火热征集中赛事速览
+- [S级] 2026—2027 紫金奖·AIGC创意大赛 (id: zijin-aigc-2026) | 单项最高 ¥100万 | 截稿: 2027-03-31 | 难度: S | 配置: 建议 2-4 人小队, 3-4 周精磨 | 官网: https://www.zjjsjds.com
+- [S级] FlovaAI × HappyWan × 阿里云 AI视频创作大赛 (id: flova-aliyun-2026) | 现金总奖池 ¥50万 | 截稿: 2026-12-31 | 难度: A | 配置: 个人高手 / 2人协作, 1-2 周打磨 | 官网: https://www.aibetas.com
+- [S级] 2026 AIGC“和氏璧奖”短视频创作大赛 (id: heshibi-aigc-2026) | 总奖 ¥45万 · 头奖 ¥10万 | 截稿: 2026-12-28 | 难度: A | 配置: 个人高手 / 2人协作, 1-2 周打磨 | 官网: https://www.aibetas.com
+- [S级] 微博短剧年度AI创作大赛（微博AI片场） (id: weibo-ai-drama-2026) | 头奖 ¥10万 + 百亿流量 | 截稿: 2027-01-10 | 难度: A | 配置: 个人高手 / 2人协作, 1-2 周打磨 | 官网: https://weibo.com
+- [S级] 2026 游点灵全国AI游戏创作大赛（筑梦南山） (id: tencent-youdianling-2026) | ¥100万池 · 190 获奖席位 | 截稿: 2027-01-25 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://game.qq.com
+- [S级] 可灵AI 4.0《生如歌》AIMV & 4K影像创作大赛 (id: kling-4k-2026) | 单项最高 ¥10万 + 灵感值 | 截稿: 2027-01-20 | 难度: S | 配置: 建议 2-4 人小队, 3-4 周精磨 | 官网: https://klingai.kuaishou.com
+- [S级] B站「Build in Bilibili」AI创造公开赛 S2 (id: bilibili-ai-create-2026) | 百万级激励 + 首页流量 | 截稿: 2027-01-15 | 难度: A | 配置: 个人高手 / 2人协作, 1-2 周打磨 | 官网: https://www.bilibili.com
+- [A级] TRAE AI 全国大学生创造力大赛 (id: trae-ai-2026) | 个人最高 ¥3万 + 大厂内推 | 截稿: 2026-12-25 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/trae-university-creativity-2026
+- [A级] 「Go to Build」阿里通义千问创作 AIGC 大赛 (id: qianwen-aigc-2026) | 丰厚现金奖 + 通义算力包 | 截稿: 2027-01-20 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/qianwen-aigc-competition-2026
+- [A级] 「AI北京」城市公共品牌 IP 共创大赛 (id: beijing-ip-2026) | 现金大奖 + 城市IP官方落地 | 截稿: 2027-01-25 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026
+- [A级] 「数生光影」2026 数智 AI 短剧创作大赛 (id: gasdc-drama-2026) | 现金奖池 + 平台分账签约 | 截稿: 2027-02-10 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/gasdc-shushengguangying-ai-shortdrama-2026
+- [A级] 2027 CNICIF 国际 AI 短片创作大赛 (id: cnicif-film-2027) | 国际影展奖杯 + 现金激励 | 截稿: 2027-02-28 | 难度: A | 配置: 个人高手 / 2人协作, 1-2 周打磨 | 官网: https://www.aibetas.com/aigc_events/cnicif-international-ai-shortfilm-2027
+- [B级] “讲好宜春故事”江西宜春市 AIGC 新原创大赛 (id: yichun-aigc-2026) | 等级现金奖 + 官媒展播 | 截稿: 2027-01-31 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/yichun-aigc-creation-competition
+- [B级] 2026 奇想创意 AI 影片创作大赛 (id: qixiang-film-2026) | 分类现金奖 + 孵化扶持 | 截稿: 2027-01-18 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026
+- [B级] 2026 山东潍坊 AIGC 城市文旅视频大赛 (id: weifang-aigc-2026) | 现金奖励 + 文旅官媒展播 | 截稿: 2027-01-12 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/page/2/
+- [B级] 2026 镇江“长江与大运河”AI 创意视听大赛 (id: zhenjiang-canal-2026) | 现金奖励 + 市级官媒展播 | 截稿: 2027-01-22 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/
+- [C级] 河北省首届公益 AI 创作大赛作品征集 (id: hebei-public-ai-2026) | 公益奖励 + 省级荣誉证书 | 截稿: 2027-01-05 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/page/3/
+- [B级] 首届江苏省消防宣传AIGC短视频创作大赛 (id: jiangsu-fire-aigc-2026) | 单项数万元 + 省级证书 | 截稿: 2026-12-28 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.baidu.com/s?wd=%E6%B1%9F%E8%8B%8F%E7%9C%81%E6%B6%88%E9%98%B2%E5%AE%A3%E4%BC%A0AIGC%E7%9F%AD%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%A4%A7%E8%B5%9B
+- [B级] 圣城杯·“Hi邹城”文旅AI创意大赛 (id: zoucheng-tourism-ai-2026) | 最高 ¥5,000 + 证书 | 截稿: 2027-01-10 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.baidu.com/s?wd=%E5%9C%A3%E5%9F%8E%E6%9D%AF+Hi%E9%82%B9%E5%9F%8E+%E6%96%87%E6%97%85AI%E5%88%9B%E6%84%8F%E5%A4%A7%E8%B5%9B
+- [B级] 2026 首届镇远AI短视频征集暨电商技能大赛 (id: zhenyuan-ai-rural-2026) | 冠军 ¥8,000 + 单项奖 | 截稿: 2027-01-16 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.baidu.com/s?wd=2026+%E9%95%87%E8%BF%9CAI%E7%9F%AD%E8%A7%86%E9%A2%91%E5%BE%81%E9%9B%86%E5%A4%A7%E8%B5%9B
+- [B级] 2027 iconfont × if Studio × 天猫校园 AI视频大赛 (id: iconfont-ifstudio-2027) | 200+ 实物（顶奖 iPhone 18） | 截稿: 2027-01-06 | 难度: D | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.iconfont.cn
+- [C级] 多省市司法厅/局“全民普法”AI短视频征集 (id: justice-law-ai-2026) | 单项 ¥2千–8千 + 证书 | 截稿: 2027-01-20 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: http://www.legaldaily.com.cn
+- [D级] 地方科协 / 高校青年 AI 艺术季轻量体验赛 (id: campus-community-aigc-2026) | 荣誉证书 + 算力体验包 | 截稿: 2027-01-31 | 难度: D | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.cast.org.cn
