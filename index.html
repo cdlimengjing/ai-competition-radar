@@ -190,6 +190,22 @@
     .drawer-slide { animation: drawerIn 0.22s cubic-bezier(0.16, 1, 0.3, 1); }
     @keyframes drawerIn { from { transform: translateX(30px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
   </style>
+<!--LMJ-SUBNAV-CSS:START--><style>
+/* 李梦境AIGC 子站底部导航 lmj-subnav v1：七站同一份结构和样式，只换主题类 */
+.lmj-subnav{--lmj-fg:rgba(20,32,26,.72);--lmj-strong:#14201A;--lmj-brand:rgba(20,32,26,.62);--lmj-acc:#E8542F;box-sizing:border-box;position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 16px;width:100%;max-width:100%;min-width:0;margin:0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px));font:400 12px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:.02em;text-align:center;color:var(--lmj-fg);background:none;border:0;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-user-select:auto;user-select:auto}
+.lmj-subnav--dark{--lmj-fg:rgba(255,255,255,.66);--lmj-strong:#fff;--lmj-brand:rgba(255,255,255,.52)}
+.lmj-subnav>*{box-sizing:border-box;margin:0;padding:4px 0 2px;white-space:nowrap;font:inherit;letter-spacing:inherit;line-height:inherit}
+.lmj-subnav .lmj-subnav__brand{color:var(--lmj-brand);font-size:11px;letter-spacing:.08em}
+.lmj-subnav .lmj-subnav__brand::after{content:"";display:inline-block;width:1px;height:9px;margin-left:16px;background:currentColor;opacity:.55;vertical-align:-1px}
+.lmj-subnav .lmj-subnav__a{color:var(--lmj-fg);text-decoration:none;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.lmj-subnav a.lmj-subnav__a:hover{color:var(--lmj-strong);border-bottom-color:currentColor}
+.lmj-subnav a.lmj-subnav__a:focus-visible{color:var(--lmj-strong);outline:2px solid var(--lmj-acc);outline-offset:2px;border-radius:2px}
+.lmj-subnav .lmj-subnav__a.is-cur{color:var(--lmj-strong);font-weight:600;border-bottom-color:var(--lmj-acc);cursor:default}
+@media (max-width:480px){.lmj-subnav{gap:2px 14px;padding-top:16px}}
+@media print{.lmj-subnav{display:none!important}}
+/* AI 赛事：压在极光背景层之上 */
+.lmj-subnav--aiss{z-index:10}
+</style><!--LMJ-SUBNAV-CSS:END-->
 </head>
 <body class="antialiased relative">
 
@@ -353,6 +369,7 @@
     <!-- Main Gallery / Matrix Mount -->
     <section id="boardMount"></section>
   </main>
+<!--LMJ-SUBNAV:START--><nav class="lmj-subnav lmj-subnav--dark lmj-subnav--aiss" aria-label="李梦境AIGC 站点导航"><span class="lmj-subnav__brand">李梦境AIGC</span><a class="lmj-subnav__a" href="https://limengjing.com/">主页</a><a class="lmj-subnav__a" href="https://lxf.limengjing.com/">简历</a><span class="lmj-subnav__a is-cur" aria-current="page">AI 赛事</span><a class="lmj-subnav__a" href="https://word.limengjing.com/">背单词擂台</a><a class="lmj-subnav__a" href="https://earthonline.limengjing.com/">地球 online</a><a class="lmj-subnav__a" href="https://qm.limengjing.com/">予名</a><a class="lmj-subnav__a" href="https://skill.limengjing.com/">开源 Skill</a></nav><!--LMJ-SUBNAV:END-->
 
   <!-- Minimal High-Signal Capability Assessment Drawer -->
   <div id="detailOverlay" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-sm flex justify-end">
