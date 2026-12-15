@@ -310,6 +310,24 @@ def write_llms_txt(items: list[dict[str, Any]]) -> None:
     LLMS_TXT.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+# ---- 李梦境AIGC 子站底部导航（2026-12 加）----
+# index.html 每次同步只做正则替换；这里再兜底一次：导航或样式块不在了就补回去，保证自动更新永远冲不掉它。
+# 改导航内容时，这两段要和 index.html 里 LMJ-SUBNAV 标记之间的内容保持一致。
+SUBNAV_CSS_BLOCK = '<!--LMJ-SUBNAV-CSS:START--><style>\n/* 李梦境AIGC 子站底部导航 lmj-subnav v1：七站同一份结构和样式，只换主题类 */\n.lmj-subnav{--lmj-fg:rgba(20,32,26,.72);--lmj-strong:#14201A;--lmj-brand:rgba(20,32,26,.62);--lmj-acc:#E8542F;box-sizing:border-box;position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 16px;width:100%;max-width:100%;min-width:0;margin:0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px));font:400 12px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:.02em;text-align:center;color:var(--lmj-fg);background:none;border:0;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-user-select:auto;user-select:auto}\n.lmj-subnav--dark{--lmj-fg:rgba(255,255,255,.66);--lmj-strong:#fff;--lmj-brand:rgba(255,255,255,.52)}\n.lmj-subnav>*{box-sizing:border-box;margin:0;padding:4px 0 2px;white-space:nowrap;font:inherit;letter-spacing:inherit;line-height:inherit}\n.lmj-subnav .lmj-subnav__brand{color:var(--lmj-brand);font-size:11px;letter-spacing:.08em}\n.lmj-subnav .lmj-subnav__brand::after{content:"";display:inline-block;width:1px;height:9px;margin-left:16px;background:currentColor;opacity:.55;vertical-align:-1px}\n.lmj-subnav .lmj-subnav__a{color:var(--lmj-fg);text-decoration:none;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}\n.lmj-subnav a.lmj-subnav__a:hover{color:var(--lmj-strong);border-bottom-color:currentColor}\n.lmj-subnav a.lmj-subnav__a:focus-visible{color:var(--lmj-strong);outline:2px solid var(--lmj-acc);outline-offset:2px;border-radius:2px}\n.lmj-subnav .lmj-subnav__a.is-cur{color:var(--lmj-strong);font-weight:600;border-bottom-color:var(--lmj-acc);cursor:default}\n@media (max-width:480px){.lmj-subnav{gap:2px 14px;padding-top:16px}}\n@media print{.lmj-subnav{display:none!important}}\n/* AI 赛事：压在极光背景层之上 */\n.lmj-subnav--aiss{z-index:10}\n</style><!--LMJ-SUBNAV-CSS:END-->\n'
+SUBNAV_NAV_BLOCK = '<!--LMJ-SUBNAV:START--><nav class="lmj-subnav lmj-subnav--dark lmj-subnav--aiss" aria-label="李梦境AIGC 站点导航"><span class="lmj-subnav__brand">李梦境AIGC</span><a class="lmj-subnav__a" href="https://limengjing.com/">主页</a><a class="lmj-subnav__a" href="https://lxf.limengjing.com/">简历</a><span class="lmj-subnav__a is-cur" aria-current="page">AI 赛事</span><a class="lmj-subnav__a" href="https://word.limengjing.com/">背单词擂台</a><a class="lmj-subnav__a" href="https://earthonline.limengjing.com/">地球 online</a><a class="lmj-subnav__a" href="https://qm.limengjing.com/">予名</a><a class="lmj-subnav__a" href="https://skill.limengjing.com/">开源 Skill</a></nav><!--LMJ-SUBNAV:END-->\n'
+
+
+def ensure_subnav(html: str) -> str:
+    if "<!--LMJ-SUBNAV-CSS:START-->" not in html and "</head>" in html:
+        html = html.replace("</head>", SUBNAV_CSS_BLOCK + "</head>", 1)
+    if "<!--LMJ-SUBNAV:START-->" not in html:
+        if "  </main>\n" in html:
+            html = html.replace("  </main>\n", "  </main>\n" + SUBNAV_NAV_BLOCK, 1)
+        elif "</body>" in html:
+            html = html.replace("</body>", SUBNAV_NAV_BLOCK + "</body>", 1)
+    return html
+
+
 def sync_index_html(items: list[dict[str, Any]]) -> None:
     if not INDEX_HTML.exists():
         return
@@ -368,12 +386,15 @@ def sync_index_html(items: list[dict[str, Any]]) -> None:
             count=1,
         )
 
+    # 4. Keep the 李梦境AIGC cross-site footer nav
+    html = ensure_subnav(html)
+
     INDEX_HTML.write_text(html, encoding="utf-8")
 
 
 def main() -> None:
     if CONTESTS_JSON.exists():
-        feed = json.loads(CONTESTS_JSON.read_text(encoding="utf-8"))
+        feed = json.loads(CONTESTS_JSON.read_text(encoding="utf-8-sig"))
         items: list[dict[str, Any]] = feed.get("competitions", [])
     else:
         items = []
