@@ -1,9 +1,464 @@
-﻿{
+{
   "schema": "cn-ai-contest-radar/v3",
   "siteName": "AI赛事·实时更新",
-  "referenceDate": "2026-12-14",
-  "total": 38,
+  "referenceDate": "2026-12-15",
+  "total": 49,
   "competitions": [
+    {
+      "id": "flova-happywan-aliyun-video-competition-2026",
+      "vi": "kling",
+      "shortName": "FlovaAI×Ha",
+      "posterTitle": "FlovaAI×Ha",
+      "posterSub": "AI视频/剧情短片",
+      "name": "FlovaAI×HappyWan×阿里云AI视频创作大赛｜50万元税前奖池，12月31日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥50万，截稿日期 2026-12-31。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2026-12-31",
+      "prizeSummary": "奖池约 ¥50万",
+      "prizePoolNumeric": 500000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "A",
+        "prize": "S",
+        "difficulty": "S",
+        "scale": "S",
+        "theme": "A"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2026-12-31，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "建议 2–4 人小队",
+        "effort": "3–4 周精磨",
+        "minDays": 21,
+        "minTeam": 2,
+        "skills": [
+          "分镜叙事",
+          "角色一致性控图",
+          "视频生成运镜",
+          "后期调色配音"
+        ]
+      }
+    },
+    {
+      "id": "trae-university-creativity-2026",
+      "vi": "vivo",
+      "shortName": "TRAE AI全国大",
+      "posterTitle": "TRAE AI全国大",
+      "posterSub": "AI游戏/交互/智能体",
+      "name": "TRAE AI全国大学生创造力大赛｜个人最高3万元，12月25日截止",
+      "shortDesc": "系统自动监测收录的最新 AI游戏/交互/智能体 赛事，奖池约 ¥3万，截稿日期 2026-12-25。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "高校/学术/设计社区",
+      "category": "AI游戏/交互/智能体",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2026-12-25",
+      "prizeSummary": "奖池约 ¥3万",
+      "prizePoolNumeric": 30000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI游戏/交互/智能体 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "B",
+        "prize": "C",
+        "difficulty": "B",
+        "scale": "S",
+        "theme": "A"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2026-12-25，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "4–7 天出片",
+        "minDays": 5,
+        "minTeam": 1,
+        "skills": [
+          "AI产品创意",
+          "零代码/AI辅助开发",
+          "演示视频包装"
+        ]
+      }
+    },
+    {
+      "id": "weibo-short-drama-ai-creation-competition-2026",
+      "vi": "mango",
+      "shortName": "一等奖10万！微博短",
+      "posterTitle": "一等奖10万！微博短",
+      "posterSub": "AI微短剧",
+      "name": "一等奖10万！微博短剧年度AI创作大赛【微博AI片场】重磅启幕",
+      "shortDesc": "系统自动监测收录的最新 AI微短剧 赛事，一等奖10万！微博短剧年度AI创作大赛【微，截稿日期 2027-01-19。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "行业协会/电影节",
+      "category": "AI微短剧",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2027-01-19",
+      "prizeSummary": "一等奖10万！微博短剧年度AI创作大赛【微",
+      "prizePoolNumeric": 100000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/weibo-short-drama-ai-creation-competition-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI微短剧 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "A",
+        "prize": "B",
+        "difficulty": "B",
+        "scale": "S",
+        "theme": "A"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-01-19，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "4–7 天出片",
+        "minDays": 5,
+        "minTeam": 1,
+        "skills": [
+          "强钩子短剧剧本",
+          "跨镜头角色一致",
+          "AI对口型/配音",
+          "快节奏剪辑"
+        ]
+      }
+    },
+    {
+      "id": "aigcasia-world-university-aigc-2027",
+      "vi": "kling",
+      "shortName": "2027全球高校AI",
+      "posterTitle": "2027全球高校AI",
+      "posterSub": "AI视频/剧情短片",
+      "name": "2027全球高校AIGC创作大赛｜11万港元奖金，2027年3月31日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥11万，截稿日期 2027-03-31。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "高校/学术/设计社区",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2027-03-31",
+      "prizeSummary": "奖池约 ¥11万",
+      "prizePoolNumeric": 110000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/aigcasia-world-university-aigc-2027",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "A",
+        "prize": "B",
+        "difficulty": "B",
+        "scale": "S",
+        "theme": "A"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-03-31，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "4–7 天出片",
+        "minDays": 5,
+        "minTeam": 1,
+        "skills": [
+          "文生视频工具",
+          "基础剪辑配乐",
+          "贴题创意脚本"
+        ]
+      }
+    },
+    {
+      "id": "yichun-aigc-creation-competition",
+      "vi": "kling",
+      "shortName": "宜春AIGC创作大赛",
+      "posterTitle": "宜春AIGC创作大赛",
+      "posterSub": "AI视频/剧情短片",
+      "name": "宜春AIGC创作大赛正式开启",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥5万，截稿日期 2027-01-03。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2027-01-03",
+      "prizeSummary": "奖池约 ¥5万",
+      "prizePoolNumeric": 50000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/yichun-aigc-creation-competition",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "B",
+        "prize": "B",
+        "difficulty": "C",
+        "scale": "B",
+        "theme": "B"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-01-03，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "1 个周末（2天）",
+        "minDays": 2,
+        "minTeam": 1,
+        "skills": [
+          "文生视频工具",
+          "基础剪辑配乐",
+          "贴题创意脚本"
+        ]
+      }
+    },
+    {
+      "id": "gasdc-shushengguangying-ai-shortdrama-2026",
+      "vi": "mango",
+      "shortName": "“数生光影”数智AI",
+      "posterTitle": "“数生光影”数智AI",
+      "posterSub": "AI微短剧",
+      "name": "“数生光影”数智AI短剧大赛｜34万元奖金池，2027年2月27日截止",
+      "shortDesc": "系统自动监测收录的最新 AI微短剧 赛事，奖池约 ¥34万，截稿日期 2027-02-27。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "行业协会/电影节",
+      "category": "AI微短剧",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2027-02-27",
+      "prizeSummary": "奖池约 ¥34万",
+      "prizePoolNumeric": 340000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/gasdc-shushengguangying-ai-shortdrama-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI微短剧 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "B",
+        "prize": "A",
+        "difficulty": "A",
+        "scale": "B",
+        "theme": "B"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-02-27，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "个人高手 / 2人协作",
+        "effort": "1–2 周打磨",
+        "minDays": 10,
+        "minTeam": 1,
+        "skills": [
+          "强钩子短剧剧本",
+          "跨镜头角色一致",
+          "AI对口型/配音",
+          "快节奏剪辑"
+        ]
+      }
+    },
+    {
+      "id": "cnicif-international-ai-shortfilm-2027",
+      "vi": "kling",
+      "shortName": "2027文博会·国际",
+      "posterTitle": "2027文博会·国际",
+      "posterSub": "AI视频/剧情短片",
+      "name": "2027文博会·国际AI短片大会｜六大赛道，2027年3月20日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥5万，截稿日期 2027-03-20。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2027-03-20",
+      "prizeSummary": "奖池约 ¥5万",
+      "prizePoolNumeric": 50000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/cnicif-international-ai-shortfilm-2027",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "A",
+        "prize": "B",
+        "difficulty": "B",
+        "scale": "S",
+        "theme": "S"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-03-20，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "4–7 天出片",
+        "minDays": 5,
+        "minTeam": 1,
+        "skills": [
+          "文生视频工具",
+          "基础剪辑配乐",
+          "贴题创意脚本"
+        ]
+      }
+    },
+    {
+      "id": "qixiang-creative-ai-film-competition-2026",
+      "vi": "kling",
+      "shortName": "创意无界·AI影视创",
+      "posterTitle": "创意无界·AI影视创",
+      "posterSub": "AI视频/剧情短片",
+      "name": "创意无界·AI影视创作大赛｜最高5万元现金＋500万积分，12月24日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥5万，截稿日期 2026-12-24。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2026-12-24",
+      "prizeSummary": "奖池约 ¥5万",
+      "prizePoolNumeric": 50000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "B",
+        "prize": "B",
+        "difficulty": "C",
+        "scale": "B",
+        "theme": "B"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2026-12-24，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "1 个周末（2天）",
+        "minDays": 2,
+        "minTeam": 1,
+        "skills": [
+          "文生视频工具",
+          "基础剪辑配乐",
+          "贴题创意脚本"
+        ]
+      }
+    },
+    {
+      "id": "kling-shengruge-aimv-2026",
+      "vi": "kling",
+      "shortName": "周深《生如歌》AIM",
+      "posterTitle": "周深《生如歌》AIM",
+      "posterSub": "AI视频/剧情短片",
+      "name": "周深《生如歌》AIMV创作大赛｜最高现金奖18,888元，12月25日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥5万，截稿日期 2026-12-25。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2026-12-25",
+      "prizeSummary": "奖池约 ¥5万",
+      "prizePoolNumeric": 50000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "B",
+        "prize": "B",
+        "difficulty": "C",
+        "scale": "B",
+        "theme": "B"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2026-12-25，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "1 个周末（2天）",
+        "minDays": 2,
+        "minTeam": 1,
+        "skills": [
+          "文生视频工具",
+          "基础剪辑配乐",
+          "贴题创意脚本"
+        ]
+      }
+    },
+    {
+      "id": "ai-beijing-city-ip-competition-2026",
+      "vi": "jimeng",
+      "shortName": "“AI北京”城市公共",
+      "posterTitle": "“AI北京”城市公共",
+      "posterSub": "AI图文/海报/文创",
+      "name": "“AI北京”城市公共品牌IP共创大赛｜赛道金奖5万元，2027年4月15日截止",
+      "shortDesc": "系统自动监测收录的最新 AI图文/海报/文创 赛事，奖池约 ¥5万，截稿日期 2027-04-15。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "地方文旅/政府",
+      "category": "AI图文/海报/文创",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2027-04-15",
+      "prizeSummary": "奖池约 ¥5万",
+      "prizePoolNumeric": 50000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI图文/海报/文创 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "A",
+        "prize": "B",
+        "difficulty": "B",
+        "scale": "A",
+        "theme": "S"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-04-15，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "4–7 天出片",
+        "minDays": 5,
+        "minTeam": 1,
+        "skills": [
+          "高审美构图",
+          "系列化提示词控制",
+          "PS/排版精修",
+          "品牌IP延展"
+        ]
+      }
+    },
+    {
+      "id": "zhenjiang-aigc-video-competition-2026",
+      "vi": "kling",
+      "shortName": "2026镇江首届AI",
+      "posterTitle": "2026镇江首届AI",
+      "posterSub": "AI视频/剧情短片",
+      "name": "2026镇江首届AIGC视频创作大赛｜最高1.5万元税前奖金，12月31日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥1万，截稿日期 2026-12-31。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-15",
+      "deadline": "2026-12-31",
+      "prizeSummary": "奖池约 ¥1万",
+      "prizePoolNumeric": 15000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "B",
+        "prize": "C",
+        "difficulty": "C",
+        "scale": "B",
+        "theme": "B"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2026-12-31，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "1 个周末（2天）",
+        "minDays": 2,
+        "minTeam": 1,
+        "skills": [
+          "文生视频工具",
+          "基础剪辑配乐",
+          "贴题创意脚本"
+        ]
+      }
+    },
     {
       "id": "zijin-aigc-2026",
       "vi": "zijin",
