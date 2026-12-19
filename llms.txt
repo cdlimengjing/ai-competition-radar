@@ -1,7 +1,7 @@
 # AI赛事·实时更新 (CN AI Competition Radar)
 
 > 中国大陆 AI / AIGC 赛事实时聚合画廊与 SABCD 多维能力评估协议。
-> 最后自动同步日期: 2026-12-19 | 收录总数: 49
+> 最后自动同步日期: 2026-12-20 | 收录总数: 50
 
 ## Agent 接入指引
 - 网页内嵌 JSON 节点: `<script id="agent-contest-feed" type="application/json">`
@@ -11,6 +11,7 @@
 - 配套 Agent Skill: `/skill/SKILL.md`
 
 ## 当前火热征集中赛事速览
+- [B级] 可灵AI Kling 4.5 Preview 动作大片创作赛｜金奖1万美元，12月28日截止 (id: kling-45-action-2026) | 奖池约 ¥1万 | 截稿: 2026-12-28 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/kling-45-action-2026
 - [A级] FlovaAI×HappyWan×阿里云AI视频创作大赛｜50万元税前奖池，12月31日截止 (id: flova-happywan-aliyun-video-competition-2026) | 奖池约 ¥50万 | 截稿: 2026-12-31 | 难度: S | 配置: 建议 2–4 人小队, 3–4 周精磨 | 官网: https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026
 - [B级] TRAE AI全国大学生创造力大赛｜个人最高3万元，12月25日截止 (id: trae-university-creativity-2026) | 奖池约 ¥3万 | 截稿: 2026-12-25 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/trae-university-creativity-2026
 - [A级] 一等奖10万！微博短剧年度AI创作大赛【微博AI片场】重磅启幕 (id: weibo-short-drama-ai-creation-competition-2026) | 一等奖10万！微博短剧年度AI创作大赛【微 | 截稿: 2027-01-19 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/weibo-short-drama-ai-creation-competition-2026

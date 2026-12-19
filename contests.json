@@ -1,9 +1,50 @@
 {
   "schema": "cn-ai-contest-radar/v3",
   "siteName": "AI赛事·实时更新",
-  "referenceDate": "2026-12-19",
-  "total": 49,
+  "referenceDate": "2026-12-20",
+  "total": 50,
   "competitions": [
+    {
+      "id": "kling-45-action-2026",
+      "vi": "kling",
+      "shortName": "可灵AI Kling",
+      "posterTitle": "可灵AI Kling",
+      "posterSub": "AI视频/剧情短片",
+      "name": "可灵AI Kling 4.5 Preview 动作大片创作赛｜金奖1万美元，12月28日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥1万，截稿日期 2026-12-28。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-20",
+      "deadline": "2026-12-28",
+      "prizeSummary": "奖池约 ¥1万",
+      "prizePoolNumeric": 10000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/kling-45-action-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "B",
+        "prize": "C",
+        "difficulty": "C",
+        "scale": "B",
+        "theme": "B"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2026-12-28，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "单人独立可战",
+        "effort": "1 个周末（2天）",
+        "minDays": 2,
+        "minTeam": 1,
+        "skills": [
+          "文生视频工具",
+          "基础剪辑配乐",
+          "贴题创意脚本"
+        ]
+      }
+    },
     {
       "id": "flova-happywan-aliyun-video-competition-2026",
       "vi": "kling",
