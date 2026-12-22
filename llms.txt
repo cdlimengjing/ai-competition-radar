@@ -1,7 +1,7 @@
 # AI赛事·实时更新 (CN AI Competition Radar)
 
 > 中国大陆 AI / AIGC 赛事实时聚合画廊与 SABCD 多维能力评估协议。
-> 最后自动同步日期: 2026-12-22 | 收录总数: 50
+> 最后自动同步日期: 2026-12-23 | 收录总数: 50
 
 ## Agent 接入指引
 - 网页内嵌 JSON 节点: `<script id="agent-contest-feed" type="application/json">`
