@@ -1,7 +1,7 @@
 # AI赛事·实时更新 (CN AI Competition Radar)
 
 > 中国大陆 AI / AIGC 赛事实时聚合画廊与 SABCD 多维能力评估协议。
-> 最后自动同步日期: 2026-12-24 | 收录总数: 50
+> 最后自动同步日期: 2026-12-25 | 收录总数: 50
 
 ## Agent 接入指引
 - 网页内嵌 JSON 节点: `<script id="agent-contest-feed" type="application/json">`
@@ -19,7 +19,6 @@
 - [B级] 宜春AIGC创作大赛正式开启 (id: yichun-aigc-creation-competition) | 奖池约 ¥5万 | 截稿: 2027-01-03 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/yichun-aigc-creation-competition
 - [B级] “数生光影”数智AI短剧大赛｜34万元奖金池，2027年2月27日截止 (id: gasdc-shushengguangying-ai-shortdrama-2026) | 奖池约 ¥34万 | 截稿: 2027-02-27 | 难度: A | 配置: 个人高手 / 2人协作, 1–2 周打磨 | 官网: https://www.aibetas.com/aigc_events/gasdc-shushengguangying-ai-shortdrama-2026
 - [A级] 2027文博会·国际AI短片大会｜六大赛道，2027年3月20日截止 (id: cnicif-international-ai-shortfilm-2027) | 奖池约 ¥5万 | 截稿: 2027-03-20 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/cnicif-international-ai-shortfilm-2027
-- [B级] 创意无界·AI影视创作大赛｜最高5万元现金＋500万积分，12月24日截止 (id: qixiang-creative-ai-film-competition-2026) | 奖池约 ¥5万 | 截稿: 2026-12-24 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026
 - [B级] 周深《生如歌》AIMV创作大赛｜最高现金奖18,888元，12月25日截止 (id: kling-shengruge-aimv-2026) | 奖池约 ¥5万 | 截稿: 2026-12-25 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026
 - [A级] “AI北京”城市公共品牌IP共创大赛｜赛道金奖5万元，2027年4月15日截止 (id: ai-beijing-city-ip-competition-2026) | 奖池约 ¥5万 | 截稿: 2027-04-15 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026
 - [B级] 2026镇江首届AIGC视频创作大赛｜最高1.5万元税前奖金，12月31日截止 (id: zhenjiang-aigc-video-competition-2026) | 奖池约 ¥1万 | 截稿: 2026-12-31 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026

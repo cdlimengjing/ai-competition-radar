@@ -1,7 +1,7 @@
 {
   "schema": "cn-ai-contest-radar/v3",
   "siteName": "AI赛事·实时更新",
-  "referenceDate": "2026-12-24",
+  "referenceDate": "2026-12-25",
   "total": 50,
   "competitions": [
     {
@@ -347,7 +347,7 @@
       "organizerType": "商业大厂/AI平台",
       "category": "AI视频/剧情短片",
       "region": "全国",
-      "status": "open",
+      "status": "annual",
       "startDate": "2026-12-15",
       "deadline": "2026-12-24",
       "prizeSummary": "奖池约 ¥5万",
