@@ -1,7 +1,7 @@
 # AI赛事·实时更新 (CN AI Competition Radar)
 
 > 中国大陆 AI / AIGC 赛事实时聚合画廊与 SABCD 多维能力评估协议。
-> 最后自动同步日期: 2026-12-25 | 收录总数: 51
+> 最后自动同步日期: 2026-12-26 | 收录总数: 51
 
 ## Agent 接入指引
 - 网页内嵌 JSON 节点: `<script id="agent-contest-feed" type="application/json">`
@@ -14,13 +14,11 @@
 - [B级] “用AI讲好潍坊故事”潍坊AIGC创意视频大赛｜30—180秒视频，12月底截止 (id: weifang-aigc-video-competition-2026) | 奖池约 ¥5万 | 截稿: 2027-01-29 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026
 - [B级] 可灵AI Kling 4.5 Preview 动作大片创作赛｜金奖1万美元，12月28日截止 (id: kling-45-action-2026) | 奖池约 ¥1万 | 截稿: 2026-12-28 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/kling-45-action-2026
 - [A级] FlovaAI×HappyWan×阿里云AI视频创作大赛｜50万元税前奖池，12月31日截止 (id: flova-happywan-aliyun-video-competition-2026) | 奖池约 ¥50万 | 截稿: 2026-12-31 | 难度: S | 配置: 建议 2–4 人小队, 3–4 周精磨 | 官网: https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026
-- [B级] TRAE AI全国大学生创造力大赛｜个人最高3万元，12月25日截止 (id: trae-university-creativity-2026) | 奖池约 ¥3万 | 截稿: 2026-12-25 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/trae-university-creativity-2026
 - [A级] 一等奖10万！微博短剧年度AI创作大赛【微博AI片场】重磅启幕 (id: weibo-short-drama-ai-creation-competition-2026) | 一等奖10万！微博短剧年度AI创作大赛【微 | 截稿: 2027-01-19 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/weibo-short-drama-ai-creation-competition-2026
 - [A级] 2027全球高校AIGC创作大赛｜11万港元奖金，2027年3月31日截止 (id: aigcasia-world-university-aigc-2027) | 奖池约 ¥11万 | 截稿: 2027-03-31 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/aigcasia-world-university-aigc-2027
 - [B级] 宜春AIGC创作大赛正式开启 (id: yichun-aigc-creation-competition) | 奖池约 ¥5万 | 截稿: 2027-01-03 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/yichun-aigc-creation-competition
 - [B级] “数生光影”数智AI短剧大赛｜34万元奖金池，2027年2月27日截止 (id: gasdc-shushengguangying-ai-shortdrama-2026) | 奖池约 ¥34万 | 截稿: 2027-02-27 | 难度: A | 配置: 个人高手 / 2人协作, 1–2 周打磨 | 官网: https://www.aibetas.com/aigc_events/gasdc-shushengguangying-ai-shortdrama-2026
 - [A级] 2027文博会·国际AI短片大会｜六大赛道，2027年3月20日截止 (id: cnicif-international-ai-shortfilm-2027) | 奖池约 ¥5万 | 截稿: 2027-03-20 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/cnicif-international-ai-shortfilm-2027
-- [B级] 周深《生如歌》AIMV创作大赛｜最高现金奖18,888元，12月25日截止 (id: kling-shengruge-aimv-2026) | 奖池约 ¥5万 | 截稿: 2026-12-25 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026
 - [A级] “AI北京”城市公共品牌IP共创大赛｜赛道金奖5万元，2027年4月15日截止 (id: ai-beijing-city-ip-competition-2026) | 奖池约 ¥5万 | 截稿: 2027-04-15 | 难度: B | 配置: 单人独立可战, 4–7 天出片 | 官网: https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026
 - [B级] 2026镇江首届AIGC视频创作大赛｜最高1.5万元税前奖金，12月31日截止 (id: zhenjiang-aigc-video-competition-2026) | 奖池约 ¥1万 | 截稿: 2026-12-31 | 难度: C | 配置: 单人独立可战, 1 个周末（2天） | 官网: https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026
 - [S级] 2026—2027 紫金奖·AIGC创意大赛 (id: zijin-aigc-2026) | 单项最高 ¥100万 | 截稿: 2027-03-31 | 难度: S | 配置: 建议 2-4 人小队, 3-4 周精磨 | 官网: https://www.zjjsjds.com
@@ -30,7 +28,6 @@
 - [S级] 2026 游点灵全国AI游戏创作大赛（筑梦南山） (id: tencent-youdianling-2026) | ¥100万池 · 190 获奖席位 | 截稿: 2027-01-25 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://game.qq.com
 - [S级] 可灵AI 4.0《生如歌》AIMV & 4K影像创作大赛 (id: kling-4k-2026) | 单项最高 ¥10万 + 灵感值 | 截稿: 2027-01-20 | 难度: S | 配置: 建议 2-4 人小队, 3-4 周精磨 | 官网: https://klingai.kuaishou.com
 - [S级] B站「Build in Bilibili」AI创造公开赛 S2 (id: bilibili-ai-create-2026) | 百万级激励 + 首页流量 | 截稿: 2027-01-15 | 难度: A | 配置: 个人高手 / 2人协作, 1-2 周打磨 | 官网: https://www.bilibili.com
-- [A级] TRAE AI 全国大学生创造力大赛 (id: trae-ai-2026) | 个人最高 ¥3万 + 大厂内推 | 截稿: 2026-12-25 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/trae-university-creativity-2026
 - [A级] 「Go to Build」阿里通义千问创作 AIGC 大赛 (id: qianwen-aigc-2026) | 丰厚现金奖 + 通义算力包 | 截稿: 2027-01-20 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/qianwen-aigc-competition-2026
 - [A级] 「AI北京」城市公共品牌 IP 共创大赛 (id: beijing-ip-2026) | 现金大奖 + 城市IP官方落地 | 截稿: 2027-01-25 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026
 - [A级] 「数生光影」2026 数智 AI 短剧创作大赛 (id: gasdc-drama-2026) | 现金奖池 + 平台分账签约 | 截稿: 2027-02-10 | 难度: B | 配置: 单人独立可战, 4-7 天出片 | 官网: https://www.aibetas.com/aigc_events/gasdc-shushengguangying-ai-shortdrama-2026
