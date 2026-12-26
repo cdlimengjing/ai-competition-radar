@@ -1,9 +1,51 @@
 {
   "schema": "cn-ai-contest-radar/v3",
   "siteName": "AI赛事·实时更新",
-  "referenceDate": "2026-12-26",
-  "total": 51,
+  "referenceDate": "2026-12-27",
+  "total": 52,
   "competitions": [
+    {
+      "id": "libtv-ai-action-aliyun-2027",
+      "vi": "kling",
+      "shortName": "LibTV × AI",
+      "posterTitle": "LibTV × AI",
+      "posterSub": "AI视频/剧情短片",
+      "name": "LibTV × AI Action 阿里云AI影像创作大赛｜120万元现金奖励，2027年1月14日截止",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥120万，截稿日期 2027-01-14。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-27",
+      "deadline": "2027-01-14",
+      "prizeSummary": "奖池约 ¥120万",
+      "prizePoolNumeric": 1200000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/libtv-ai-action-aliyun-2027",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "A",
+        "prize": "S",
+        "difficulty": "S",
+        "scale": "S",
+        "theme": "A"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-01-14，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "建议 2–4 人小队",
+        "effort": "3–4 周精磨",
+        "minDays": 21,
+        "minTeam": 2,
+        "skills": [
+          "分镜叙事",
+          "角色一致性控图",
+          "视频生成运镜",
+          "后期调色配音"
+        ]
+      }
+    },
     {
       "id": "weifang-aigc-video-competition-2026",
       "vi": "kling",
