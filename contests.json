@@ -1,7 +1,7 @@
 {
   "schema": "cn-ai-contest-radar/v3",
   "siteName": "AI赛事·实时更新",
-  "referenceDate": "2026-12-28",
+  "referenceDate": "2026-12-29",
   "total": 53,
   "competitions": [
     {
@@ -141,7 +141,7 @@
       "organizerType": "商业大厂/AI平台",
       "category": "AI视频/剧情短片",
       "region": "全国",
-      "status": "open",
+      "status": "annual",
       "startDate": "2026-12-20",
       "deadline": "2026-12-28",
       "prizeSummary": "奖池约 ¥1万",
@@ -772,7 +772,7 @@
       "organizerType": "行业协会/电影节",
       "category": "AI视频/剧情短片",
       "region": "全国",
-      "status": "open",
+      "status": "annual",
       "startDate": "2026-10-20",
       "deadline": "2026-12-28",
       "prizeSummary": "总奖 ¥45万 · 头奖 ¥10万",
@@ -1438,7 +1438,7 @@
       "organizerType": "国家部委/卫健/科协",
       "category": "医疗/科学科普",
       "region": "江苏",
-      "status": "open",
+      "status": "annual",
       "startDate": "2026-11-01",
       "deadline": "2026-12-28",
       "prizeSummary": "单项数万元 + 省级证书",
