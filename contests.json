@@ -2,8 +2,50 @@
   "schema": "cn-ai-contest-radar/v3",
   "siteName": "AI赛事·实时更新",
   "referenceDate": "2026-12-28",
-  "total": 52,
+  "total": 53,
   "competitions": [
+    {
+      "id": "bilibili-ai-creation-open-competition-s2-2026",
+      "vi": "kling",
+      "shortName": "B站AI创造公开赛S",
+      "posterTitle": "B站AI创造公开赛S",
+      "posterSub": "AI视频/剧情短片",
+      "name": "B站AI创造公开赛S2｜最高100万元，持续征集",
+      "shortDesc": "系统自动监测收录的最新 AI视频/剧情短片 赛事，奖池约 ¥100万，截稿日期 2027-02-01。",
+      "organizer": "官方赛事组委会（详见官网）",
+      "organizerType": "商业大厂/AI平台",
+      "category": "AI视频/剧情短片",
+      "region": "全国",
+      "status": "open",
+      "startDate": "2026-12-28",
+      "deadline": "2027-02-01",
+      "prizeSummary": "奖池约 ¥100万",
+      "prizePoolNumeric": 1000000,
+      "officialUrl": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026",
+      "officialLabel": "赛事官方入口",
+      "caseStudy": "聚焦 AI视频/剧情短片 主题创意，建议突出视觉统一性与清晰叙事。",
+      "ratings": {
+        "overall": "A",
+        "prize": "S",
+        "difficulty": "S",
+        "scale": "S",
+        "theme": "A"
+      },
+      "requirements": "原创作品须具备完整版权，并按规定添加 AI 生成内容标识。",
+      "tips": "距离截稿日 2027-02-01，建议结合自身工具链尽早出片投稿。",
+      "capabilityRequirements": {
+        "team": "建议 2–4 人小队",
+        "effort": "3–4 周精磨",
+        "minDays": 21,
+        "minTeam": 2,
+        "skills": [
+          "分镜叙事",
+          "角色一致性控图",
+          "视频生成运镜",
+          "后期调色配音"
+        ]
+      }
+    },
     {
       "id": "libtv-ai-action-aliyun-2027",
       "vi": "kling",
